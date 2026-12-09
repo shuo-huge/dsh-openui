@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenUI generative UI",
+    "description": "Renders OpenUI Lang programs written in a ```openui block as native Chat UI — cards, metrics, tables, charts and callouts — and teaches the agent that grammar.",
+    "detail": "docs/DETAIL.md"
+  }
+}
